@@ -23,11 +23,11 @@ let rand3 = Math.floor(Math.random() * 4);
 let item3 = ingredients[rand3];
 
 // creates a variable called brewedIngredients and adds my items to it before printing it out
-let brewedIngredients = [];
+const brewedIngredients = [];
 brewedIngredients.push(item1, item2, item3);
 console.log(brewedIngredients);
 
-// Makes a potion name for each option and what the potion will do
+// Makes a potion name for each option and what the potion will do, with a chance for failure
 if (
   brewedIngredients.includes("Moonpetal") &&
   brewedIngredients.includes("Dragons Breath") &&
@@ -138,7 +138,7 @@ if (
   brewedIngredients.includes("Troll Drool")
 ) {
   potionName = "Potion of Glimmerbog";
-  potionEffect = "You are unable to slip or any wet surfaces";
+  potionEffect = "You are unable to slip on any wet surfaces";
 } else if (
   brewedIngredients.includes("Glimmerwood Bark") &&
   brewedIngredients.includes("Rabbits Foot") &&
