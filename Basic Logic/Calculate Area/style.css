@@ -1,0 +1,6 @@
+div {
+  background-color: rgb(141, 141, 141);
+  border: 2px solid rgb(105, 105, 105);
+  justify-self: center;
+  text-align: center;
+}
