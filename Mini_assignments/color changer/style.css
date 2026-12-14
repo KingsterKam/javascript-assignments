@@ -1,0 +1,19 @@
+form {
+  display: flex;
+  justify-self: center;
+  flex-direction: column;
+}
+
+.hidden {
+  display: none;
+}
+
+.bottomRight {
+  background: white;
+  padding: 0.2%;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  margin-bottom: 30px;
+  font-size: large;
+}

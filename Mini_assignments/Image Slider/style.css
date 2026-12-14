@@ -1,0 +1,26 @@
+img {
+  display: flex;
+  justify-self: center;
+  width: 700px;
+}
+
+#next {
+  position: fixed;
+  bottom: 16px;
+  right: 16px; /* swap for left: 16px */
+  z-index: 1000;
+  width: 200px;
+  height: 50px;
+  font-size: 50px;
+  padding-bottom: 60px;
+}
+#previous {
+  position: fixed;
+  bottom: 16px;
+  left: 16px; /* swap for left: 16px */
+  z-index: 1000;
+  width: 200px;
+  height: 50px;
+  font-size: 50px;
+  padding-bottom: 60px;
+}
